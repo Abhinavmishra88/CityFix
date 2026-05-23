@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏙️ CityFix – Urban Issue Reporting System
 
 CityFix is a **full-stack MERN web application** designed to simplify and modernize the process of reporting and resolving **urban infrastructure issues**.  
@@ -83,3 +84,6 @@ It enables **citizens** to lodge complaints (e.g., road damage, water leakage, p
 ```bash
 git clone https://github.com/your-username/cityfix.git
 cd cityfix
+=======
+# CityFix
+>>>>>>> 10a8c638b4f9ff45a430f7a09d93aeda70ce750a
